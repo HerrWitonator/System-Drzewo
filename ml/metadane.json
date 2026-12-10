@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "N": 3000,
+  "probkowanie": "niezależne jednostajne, ze zwracaniem; budżet całkowity",
+  "wiersze": 3000,
+  "unikalne": 2967,
+  "luki": 0,
+  "szum": 0,
+  "cechy": [
+    "budzet",
+    "grafika",
+    "gry",
+    "mobilnosc",
+    "biznes"
+  ],
+  "etykieta": "rekomendacja",
+  "unikalne_na_klase": {
+    "gamingowy_podstawowy": 161,
+    "profesjonalny_podstawowy": 184,
+    "mobilny_studencki_podstawowy": 172,
+    "biznesowy_podstawowy": 77,
+    "biurowy_podstawowy": 95,
+    "gamingowy_sredni": 253,
+    "profesjonalny_sredni": 265,
+    "mobilny_studencki_sredni": 259,
+    "biznesowy_sredni": 122,
+    "biurowy_sredni": 116,
+    "gamingowy_wysoki": 332,
+    "profesjonalny_wysoki": 298,
+    "mobilny_studencki_wysoki": 320,
+    "biznesowy_wysoki": 156,
+    "biurowy_wysoki": 157
+  }
+}

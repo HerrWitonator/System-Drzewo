@@ -111,3 +111,5 @@ W dotychczasowych testach pięć przykładowych przypadków wnioskowania w przó
 Plik wybor_laptopa.lrn zawiera 60 syntetycznych przykładów, pięć atrybutów wejściowych i jedną kolumnę wyjściową z 15 klasami. Kolumny oddzielone są tabulatorami; kodowanie: Windows-1250. Wnioski pośrednie nie są osobnymi kolumnami pliku LRN.
 
 Konfiguracje sprzętu mają charakter orientacyjny. Przykłady uczące są syntetyczne, a system nie zastępuje porównania konkretnych modeli. Test w programie DeTreex nie został potwierdzony.
+
+

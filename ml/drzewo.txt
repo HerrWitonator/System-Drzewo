@@ -1,0 +1,43 @@
+|--- remainder__budzet <= 6004.50
+|   |--- sym__grafika_tak <= 0.50
+|   |   |--- sym__mobilnosc_nie <= 0.50
+|   |   |   |--- remainder__budzet <= 2999.50
+|   |   |   |   |--- class: mobilny_studencki_podstawowy
+|   |   |   |--- remainder__budzet >  2999.50
+|   |   |   |   |--- class: mobilny_studencki_sredni
+|   |   |--- sym__mobilnosc_nie >  0.50
+|   |   |   |--- sym__biznes_tak <= 0.50
+|   |   |   |   |--- remainder__budzet <= 3003.00
+|   |   |   |   |   |--- class: biurowy_podstawowy
+|   |   |   |   |--- remainder__budzet >  3003.00
+|   |   |   |   |   |--- class: biurowy_sredni
+|   |   |   |--- sym__biznes_tak >  0.50
+|   |   |   |   |--- remainder__budzet <= 2972.00
+|   |   |   |   |   |--- class: biznesowy_podstawowy
+|   |   |   |   |--- remainder__budzet >  2972.00
+|   |   |   |   |   |--- class: biznesowy_sredni
+|   |--- sym__grafika_tak >  0.50
+|   |   |--- sym__gry_nie <= 0.50
+|   |   |   |--- remainder__budzet <= 2989.50
+|   |   |   |   |--- class: gamingowy_podstawowy
+|   |   |   |--- remainder__budzet >  2989.50
+|   |   |   |   |--- class: gamingowy_sredni
+|   |   |--- sym__gry_nie >  0.50
+|   |   |   |--- remainder__budzet <= 2996.00
+|   |   |   |   |--- class: profesjonalny_podstawowy
+|   |   |   |--- remainder__budzet >  2996.00
+|   |   |   |   |--- class: profesjonalny_sredni
+|--- remainder__budzet >  6004.50
+|   |--- sym__grafika_tak <= 0.50
+|   |   |--- sym__mobilnosc_nie <= 0.50
+|   |   |   |--- class: mobilny_studencki_wysoki
+|   |   |--- sym__mobilnosc_nie >  0.50
+|   |   |   |--- sym__biznes_tak <= 0.50
+|   |   |   |   |--- class: biurowy_wysoki
+|   |   |   |--- sym__biznes_tak >  0.50
+|   |   |   |   |--- class: biznesowy_wysoki
+|   |--- sym__grafika_tak >  0.50
+|   |   |--- sym__gry_tak <= 0.50
+|   |   |   |--- class: profesjonalny_wysoki
+|   |   |--- sym__gry_tak >  0.50
+|   |   |   |--- class: gamingowy_wysoki

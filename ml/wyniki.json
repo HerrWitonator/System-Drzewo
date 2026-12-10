@@ -1,0 +1,9 @@
+{
+  "glebokosc": 5,
+  "liscie": 15,
+  "korzen": "remainder__budzet",
+  "prog": 6004.5,
+  "trening": 2400,
+  "test": 600,
+  "sklearn": "1.10.0"
+}

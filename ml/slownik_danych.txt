@@ -1,0 +1,8 @@
+sample_id: identyfikator losowania (1–3000)
+budzet: Jaki jest maksymalny budżet na laptop (zł)? | liczba | [1000, 10000] | cecha X
+grafika: Czy potrzebujesz wysokiej wydajności graficznej? | wybor | ['tak', 'nie'] | cecha X
+gry: Czy laptop ma służyć głównie do gier? | wybor | ['tak', 'nie'] | cecha X
+mobilnosc: Czy wysoka mobilność laptopa jest ważna? | wybor | ['tak', 'nie'] | cecha X
+biznes: Czy laptop ma służyć do pracy biznesowej? | wybor | ['tak', 'nie'] | cecha X
+rekomendacja: etykieta y | gamingowy_podstawowy, profesjonalny_podstawowy, mobilny_studencki_podstawowy, biznesowy_podstawowy, biurowy_podstawowy, gamingowy_sredni, profesjonalny_sredni, mobilny_studencki_sredni, biznesowy_sredni, biurowy_sredni, gamingowy_wysoki, profesjonalny_wysoki, mobilny_studencki_wysoki, biznesowy_wysoki, biurowy_wysoki
+label_source: metadane | rule_engine
